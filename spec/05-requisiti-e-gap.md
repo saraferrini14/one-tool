@@ -13,7 +13,7 @@ La piattaforma unica deve…
 | R3 | **Allocazioni e metriche di carico.** Pianificare in percentuale e in ore, con chargeability, utilization e insaturazione | Prealloc, Cassandra | Parziale: manca la vista unificata (F4) | Prealloc | D-004 |
 | R4 | **Ciclo completo delle ore.** Compilazione, approvazione a più livelli con scadenze automatiche, modifiche retroattive e commesse temporanee | Preter, Cassandra | Parziale (P1, P2, T3) | Preter, Job WBS | D-005 |
 | R5 | **Fonte unica delle anagrafiche.** Una fonte unica per persone e progetti, allineata con Oracle | People, Job WBS, Project Kit, Cassandra | Parziale: manca l'integrazione con Oracle (T2) | People, Job WBS, Project Kit | |
-| R7 | **Compliance documentale.** Gestire la compliance di progetto (GDBA, ISO 9001) sulle stesse WBS | Project Kit | Assente (F2) | Project Kit | Q-001 |
+| R7 | **Compliance documentale.** Gestire la compliance di progetto (GDBA, ISO 9001) sulle stesse WBS | Project Kit | Assente (F2) | Project Kit | D-006 |
 
 ## Gap
 

@@ -72,7 +72,7 @@ Nessun equivalente.
 
 ## Project Kit · compliance documentale (sezione Project in DEP)
 
-Raccolta e verifica della documentazione di compliance dei progetti secondo i criteri GDBA e ISO 9001. Importa da xMap l'elenco delle WBS e segnala automaticamente le commesse non conformi, eliminando le verifiche manuali su più sistemi (R7). Nella piattaforma unica vive nella sezione Project di DEP (vedi Q-001).
+Raccolta e verifica della documentazione di compliance dei progetti secondo i criteri GDBA e ISO 9001. Importa da xMap l'elenco delle WBS e segnala automaticamente le commesse non conformi, eliminando le verifiche manuali su più sistemi (R7). Nella piattaforma unica vive nella sezione Project di DEP (vedi D-006).
 
 ### Utenti e bisogni
 
