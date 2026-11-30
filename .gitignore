@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+._*
+
+# OneDrive / Office
+~$*
+*.tmp
+.~lock.*
+
+# Editor
+.vscode/
+.idea/
