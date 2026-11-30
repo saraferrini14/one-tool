@@ -22,3 +22,5 @@
 | Q-006 | Come convivono percentuale e ore (D-004) per un team che cambia tipo di contratto? Qual è il dato di riferimento e quale la conversione? | Da definire con i flussi di Prealloc. |
 | Q-007 | Il Team Member deve vedere le proprie allocazioni e i cambi di piano? Oggi non usa Prealloc ma ne è il soggetto. | Sì, in sola lettura, con notifiche. Da validare. |
 | Q-008 | Come si gestiscono i doppi ruoli (es. Team Leader di un team e Area Manager di un altro) nei coni di visibilità? | Da definire con il modello dei permessi (P3). |
+| Q-009 | Nella demo l'Area Manager parte dalla creazione di un progetto nuovo o da uno esistente? (FL-01) | Parte da un progetto nuovo: mostra meglio la continuità tra i moduli. |
+| Q-010 | La home per ruolo (US-039) entra nella demo? È una proposta e non nasce dal report. | Sì, come primo schermo: sintetizza il problema della frammentazione. Da validare. |

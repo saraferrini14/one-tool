@@ -12,9 +12,12 @@ Specifica del tool unico che unifica gli strumenti di xTech (e, in prospettiva, 
 | [03-strumenti-demo.md](03-strumenti-demo.md) | I 5 strumenti della demo: utenti, bisogni (B-xxx), funzionalità, copertura in DEP |
 | [04-matrice-ruoli-strumenti.md](04-matrice-ruoli-strumenti.md) | Chi usa cosa: ruoli × strumenti |
 | [05-requisiti-e-gap.md](05-requisiti-e-gap.md) | Requisiti R1–R8 e gap F/T/P rilevanti per la demo |
+| [06-flussi.md](06-flussi.md) | 7 flussi per ruolo (FL-xx), con il flusso principale della demo |
+| [07-user-story.md](07-user-story.md) | 39 user story (US-xxx) in 6 epic (EP-xx), con criteri di accettazione |
 
 ## Codici
 
+- **EP-xx** epic · **US-xxx** user story · **FL-xx** flusso
 - **RU-xx** ruolo unificato · **B-xxx** bisogno · **D-xxx** decisione · **Q-xxx** domanda aperta
 - **R1–R8** requisiti della baseline, **F1–F4 / T1–T3 / P1–P3** gap: sono i codici del report originale e restano invariati.
 
